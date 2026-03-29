@@ -1,0 +1,178 @@
+.market-board-section {
+  padding: 6rem 0;
+  background-color: var(--bg-color-alt);
+  position: relative;
+}
+
+/* Add a subtle background pattern or image for modern agriculture vibe */
+.market-board-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: radial-gradient(var(--border-color) 1px, transparent 1px);
+  background-size: 30px 30px;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.market-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+  position: relative;
+  z-index: 2;
+}
+
+.market-header .subtitle::before {
+  display: none;
+}
+
+.market-desc {
+  margin-top: 1rem;
+  color: var(--text-light);
+}
+
+.market-glass-panel {
+  background: white;
+  border-radius: 16px;
+  box-shadow: var(--shadow-xl, 0 20px 40px -10px rgba(0, 0, 0, 0.08));
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+  margin: 0 auto;
+  max-width: 900px;
+}
+
+.market-table-container {
+  overflow-x: auto;
+}
+
+.market-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.market-table th {
+  background-color: var(--bg-dark);
+  color: white;
+  padding: 1.25rem 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+
+.market-row {
+  border-bottom: 1px solid var(--border-color);
+  transition: background-color var(--transition-fast);
+}
+
+.market-row:hover {
+  background-color: var(--bg-color-alt);
+}
+
+.market-row:last-child {
+  border-bottom: none;
+}
+
+.market-table td {
+  padding: 1.25rem 1.5rem;
+  vertical-align: middle;
+}
+
+.crop-name {
+  font-weight: 600;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.1rem;
+}
+
+.crop-icon {
+  font-size: 1.5rem;
+  opacity: 0.8;
+}
+
+.crop-price {
+  font-weight: 500;
+  color: var(--text-light);
+}
+
+.price-value {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 1.15rem;
+  margin-left: 0.25rem;
+}
+
+.crop-var {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.var-up {
+  color: #10B981; /* Success Green */
+}
+
+.var-down {
+  color: #EF4444; /* Alert Red */
+}
+
+.var-neutral {
+  color: var(--text-light);
+}
+
+.trend-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.trend-icon.up {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: #10B981;
+}
+
+.trend-icon.down {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: #EF4444;
+}
+
+.trend-icon.neutral {
+  background-color: var(--bg-color-alt);
+  color: var(--text-light);
+}
+
+.market-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background-color: var(--bg-color);
+  border-top: 1px solid var(--border-color);
+}
+
+.update-time {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+@media (max-width: 640px) {
+  .market-actions {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+}
